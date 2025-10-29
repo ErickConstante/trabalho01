@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Fatorial em JavaScript</title>
+</head>
+<body>
+
+    <h2>Calculadora de Fatorial</h2>
+
+    <script>
+        var num = +prompt("Digite um número para ver o fatorial dele");
+
+        function fatorial(numero) {
+            var resultado = 1;
+
+            for (var i = numero; i > 1; i--) {
+                resultado *= i;
+            }
+
+            return resultado;
+        }
+
+        document.write("O fatorial de " + num + " é " + fatorial(num));
+    </script>
+
+</body>
+</html>
